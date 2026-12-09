@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio website showcasing projects and skills.">
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">AM<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Alex Morgan<span>.</span></h1>
+        <h2>Front-end Developer & Creative Problem Solver</h2>
+        <p class="intro">I build clean, accessible and responsive websites. I enjoy turning ideas into useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View my work</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Developer illustration">
+        <div class="avatar">AM</div>
+        <p>Building for the web</p>
+        <span>HTML · CSS · JavaScript</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">A LITTLE ABOUT ME</p>
+      <h2 class="section-title">Curious mind. Thoughtful code.</h2>
+      <p class="section-text">I'm a developer who likes learning by building. I focus on simple interfaces, readable code and experiences that work well on every screen.</p>
+      <div class="skills">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 class="section-title">A few things I've built</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art art-one">01</div>
+            <div class="project-content">
+              <h3>TaskFlow</h3>
+              <p>A simple task manager concept focused on keeping daily work organised.</p>
+              <span>HTML · CSS · JavaScript</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-two">02</div>
+            <div class="project-content">
+              <h3>WeatherNow</h3>
+              <p>A clean weather dashboard layout with clear information hierarchy.</p>
+              <span>HTML · CSS · JavaScript</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-three">03</div>
+            <div class="project-content">
+              <h3>FocusSpace</h3>
+              <p>A minimal landing page concept for a productivity application.</p>
+              <span>HTML · CSS · JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Have a project in mind?</h2>
+      <p class="section-text">I'm always interested in learning, collaborating and building something useful.</p>
+      <a class="button primary" href="mailto:hello@example.com">Say hello</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Alex Morgan. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
