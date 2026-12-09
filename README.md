@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Portfolio Website
 
 A responsive personal portfolio website built with plain HTML, CSS and JavaScript.
@@ -26,3 +27,7 @@ A responsive personal portfolio website built with plain HTML, CSS and JavaScrip
 ## Customize
 
 Replace the sample name, introduction, skills, project descriptions and email address in `index.html` with your own details.
+=======
+# test-repo
+A hands-on repository to learn Git and GitHub workflows
+>>>>>>> 01d9049e40bc5ca1897df5b98dbf9ddde59b6af8
